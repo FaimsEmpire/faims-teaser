@@ -2,85 +2,129 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex">
-<title>Sabar sikit | faims</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@500;600;800;900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#1B1C36">
+<title>404 tapi sengaja | faims</title>
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#1B1C36;--ink:#F4F1EA;--teal:#4FD1B5;--mute:#9A9CC4;--line:#3A3C66}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+:root{--bg:#1B1C36;--ink:#F4F1EA;--teal:#4FD1B5;--mute:#9A9CC4;--line:#3A3C66;--navy:#14152B}
 html,body{min-height:100%}
-body{background:radial-gradient(ellipse at 50% 0,#2A2C52 0,var(--bg) 60%);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;align-items:center;padding:28px 20px 40px;text-align:center}
-.top{width:100%;max-width:640px;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute)}
+body{background:#1B1C36;background:radial-gradient(ellipse at 50% 0,#2A2C52 0,#1B1C36 60%);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;display:flex;flex-direction:column;align-items:center;padding:22px 18px 46px;text-align:center;overflow-x:hidden}
+.wrap{width:100%;max-width:520px;display:flex;flex-direction:column;align-items:center}
+.top{width:100%;display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute)}
 .top b{color:var(--ink);letter-spacing:.5px}
 .top span{border:1.5px solid var(--line);border-radius:99px;padding:4px 12px;font-size:12px}
-svg{width:100%;max-width:640px;height:auto;margin-top:14px;overflow:visible}
-.big{font-family:Inter,system-ui,sans-serif;font-weight:900;font-size:190px;fill:none;stroke:var(--teal);stroke-width:2;opacity:.28;stroke-linejoin:round}
-.cable{fill:none;stroke:#4A4D86;stroke-width:9;stroke-linecap:round}
-.flow{fill:none;stroke:var(--teal);stroke-width:2.5;stroke-dasharray:3 12;stroke-linecap:round;animation:flow 1.2s linear infinite}
+#stage{position:relative;width:100%;margin-top:10px;cursor:pointer;user-select:none;-webkit-user-select:none}
+#hero{display:block;width:100%;height:auto;overflow:visible}
+.big{font-weight:900;font-size:215px;fill:none;stroke:#4FD1B5;stroke-width:2;opacity:.16;stroke-linejoin:round}
+.cable{fill:none;stroke:#4A4D86;stroke-width:8;stroke-linecap:round}
+.flow{fill:none;stroke:#4FD1B5;stroke-width:2.2;stroke-dasharray:3 12;stroke-linecap:round;animation:flow 1.2s linear infinite}
 @keyframes flow{to{stroke-dashoffset:-30}}
-.plug{animation:plug 6s ease-in-out infinite}
-@keyframes plug{0%,22%{transform:translateX(-80px)}42%,82%{transform:translateX(0)}100%{transform:translateX(-80px)}}
-.glow{opacity:0;animation:glow 6s ease-in-out infinite}
-@keyframes glow{0%,41%{opacity:0}46%{opacity:1}50%{opacity:.5}54%,80%{opacity:1}86%,100%{opacity:0}}
-.spark{opacity:0;animation:spark 6s linear infinite}
-@keyframes spark{0%,40%{opacity:0}43%{opacity:1}47%{opacity:0}100%{opacity:0}}
-.sock{fill:#23254A;stroke:var(--teal);stroke-width:4}
-.hand{font-family:"Caveat","Comic Sans MS",cursive;font-size:32px;font-weight:600;color:var(--teal);margin-top:6px}
-h1{font-size:clamp(30px,6.4vw,46px);line-height:1.08;font-weight:900;letter-spacing:-1px;margin-top:4px;max-width:560px}
-.sub{color:#C9CBE8;font-size:16px;line-height:1.55;margin-top:14px;max-width:440px}
-.card{width:100%;max-width:440px;margin-top:26px;background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:22px;padding:18px}
-.seg{display:grid;grid-template-columns:1fr 1fr;background:#14152B;border-radius:14px;padding:4px;gap:4px}
-.seg button{border:0;background:transparent;color:var(--mute);font:600 14px Inter,system-ui,sans-serif;padding:11px 8px;border-radius:11px;cursor:pointer}
-.seg button.on{background:var(--teal);color:#12132A}
-input#kontak{width:100%;height:56px;margin-top:12px;border-radius:14px;border:1.5px solid var(--line);background:#14152B;color:var(--ink);font:500 17px Inter,system-ui,sans-serif;padding:0 18px;outline:0}
+.lean{transform-origin:325px 215px;animation:lean 2.8s ease-in-out infinite}
+@keyframes lean{0%,12%{transform:translateX(0) rotate(0)}46%,56%{transform:translateX(30px) rotate(7deg)}70%,100%{transform:translateX(0) rotate(-1deg)}}
+.spark{opacity:0;animation:spark 2.8s linear infinite}
+@keyframes spark{0%,45%{opacity:0}47%{opacity:1}49%{opacity:0}51%{opacity:1}53%{opacity:0}100%{opacity:0}}
+.sweat{animation:sweat 1.4s ease-in infinite;opacity:0}
+.sweat.s2{animation-delay:.7s}
+@keyframes sweat{0%{opacity:0;transform:translate(0,0)}20%{opacity:1}100%{opacity:0;transform:translate(14px,30px)}}
+.mouth{transform-origin:326px 127px;animation:mouth .5s ease-in-out infinite alternate}
+@keyframes mouth{from{transform:scaleY(.7)}to{transform:scaleY(1.15)}}
+.sock{fill:#23254A;stroke:#4FD1B5;stroke-width:4}
+#zap{opacity:0}
+.shock #zap{opacity:1}
+.shock .lean{animation:none}
+.shock #hero{animation:shake .5s linear}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px) rotate(-1deg)}40%{transform:translateX(7px) rotate(1deg)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+#bub{position:absolute;left:3%;top:1%;max-width:62%;background:#F4F1EA;color:#1B1C36;font-weight:700;font-size:14px;line-height:1.3;padding:8px 12px;border-radius:14px;text-align:left;box-shadow:0 4px 0 rgba(0,0,0,.25);animation:pop .35s ease-out}
+#bub:after{content:"";position:absolute;left:46px;bottom:-9px;border:9px solid transparent;border-top-color:#F4F1EA;border-bottom:0}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:scale(1);opacity:1}}
+.tap{font-size:12px;color:var(--mute);margin-top:2px}
+.hand{font-size:24px;color:var(--teal);margin-top:10px;font-weight:800;font-style:italic;transform:rotate(-2deg)}
+h1{font-size:clamp(30px,8vw,46px);line-height:1.05;font-weight:900;letter-spacing:-1px;margin-top:4px}
+.sub{color:#C9CBE8;font-size:16px;line-height:1.55;margin-top:12px;max-width:440px}
+.card{width:100%;margin-top:22px;background:rgba(255,255,255,.04);border:1.5px solid var(--line);border-radius:22px;padding:18px}
+.card h2{font-size:18px;font-weight:800;margin-bottom:12px}
+.seg{display:flex;background:#14152B;border-radius:14px;padding:4px}
+.seg button{flex:1;border:0;background:transparent;color:var(--mute);font:600 14px system-ui,-apple-system,Roboto,sans-serif;padding:11px 8px;border-radius:11px;cursor:pointer}
+.seg button.on{background:#4FD1B5;color:#12132A}
+input#kontak{display:block;width:100%;height:56px;margin-top:12px;border-radius:14px;border:1.5px solid var(--line);background:#14152B;color:var(--ink);font:500 17px system-ui,-apple-system,Roboto,sans-serif;padding:0 18px;outline:0;-webkit-appearance:none;appearance:none}
 input#kontak::placeholder{color:#6E70A0}
-input#kontak:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(79,209,181,.2)}
-#btn{width:100%;height:56px;margin-top:12px;border:0;border-radius:14px;background:var(--teal);color:#12132A;font:800 17px Inter,system-ui,sans-serif;cursor:pointer}
+input#kontak:focus{border-color:var(--teal)}
+#btn{display:block;width:100%;height:56px;margin-top:12px;border:0;border-radius:14px;background:#4FD1B5;color:#12132A;font:800 17px system-ui,-apple-system,Roboto,sans-serif;cursor:pointer}
 #btn:disabled{opacity:.6}
 #msg{min-height:20px;margin-top:12px;font-size:14px;color:var(--teal)}
-.note{margin-top:2px;font-size:12px;color:var(--mute)}
-.follow{margin-top:22px;font-size:14px;color:var(--mute);display:flex;gap:10px;flex-wrap:wrap;justify-content:center;align-items:center}
-.follow span.p{border:1.5px solid var(--teal);color:var(--teal);border-radius:99px;padding:7px 16px;font-weight:800;font-size:15px}
-@media (prefers-reduced-motion:reduce){.plug,.glow,.spark,.flow{animation:none}.plug{transform:translateX(0)}.glow{opacity:1}}
+.note{font-size:12px;color:var(--mute)}
+.tt{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin-top:14px;height:54px;border-radius:14px;border:1.5px solid var(--teal);color:var(--teal);text-decoration:none;font-weight:800;font-size:16px;background:rgba(79,209,181,.06)}
+.tt svg{width:22px;height:22px}
+.gh{width:100%;margin-top:30px}
+.gh h2{font-size:22px;font-weight:900}
+.gh p{font-size:14px;color:var(--mute);margin-top:4px}
+.pw{margin-top:12px;text-align:left}
+.pw .l{display:flex;justify-content:space-between;font-size:12px;color:var(--mute);margin-bottom:5px}
+.pw .t{height:12px;border-radius:99px;background:#14152B;border:1.5px solid var(--line);overflow:hidden}
+#pwf{height:100%;width:0;background:#4FD1B5;background:linear-gradient(90deg,#4FD1B5,#8BF0D8);transition:width .25s}
+#pwm{font-size:13px;color:var(--teal);min-height:18px;margin-top:6px;text-align:left}
+#cv{display:block;width:100%;height:auto;margin-top:10px;border-radius:20px;border:1.5px solid var(--line);background:#14152B;touch-action:pan-y;outline:0}
+.foot{margin-top:26px;font-size:12px;color:#6E70A0}
+@media (prefers-reduced-motion:reduce){.lean,.flow,.spark,.sweat,.mouth,#bub{animation:none}}
 </style>
 </head>
 <body>
-<div class="top"><b>faims.io</b><span>Ralat 404</span></div>
+<div class="wrap">
+<div class="top"><b>faims</b><span>Ralat 404 (sengaja)</span></div>
 
-<svg viewBox="0 0 640 250" role="img" aria-label="Plug sedang disambungkan ke soket">
-  <text class="big" x="12" y="205">4</text>
-  <text class="big" x="408" y="205">4</text>
-  <g>
-    <rect class="sock" x="262" y="50" width="116" height="150" rx="22"/>
-    <rect x="258" y="98" width="12" height="9" rx="3" fill="#4FD1B5"/>
-    <rect x="258" y="142" width="12" height="9" rx="3" fill="#4FD1B5"/>
-    <circle cx="332" cy="125" r="6" fill="#4FD1B5"/>
-    <g class="glow">
-      <rect x="252" y="40" width="136" height="170" rx="30" fill="none" stroke="#4FD1B5" stroke-width="3" opacity=".6"/>
-      <path d="M320 80 L304 128 H322 L314 172 L344 114 H326 Z" fill="#4FD1B5"/>
+<div id="stage" role="button" tabindex="0" aria-label="Ketuk abang tukang elektrik">
+<svg id="hero" viewBox="0 0 640 280" aria-hidden="true">
+  <text class="big" x="320" y="238" text-anchor="middle">404</text>
+  <line x1="14" y1="252" x2="626" y2="252" stroke="#3A3C66" stroke-width="4" stroke-linecap="round"/>
+  <rect class="sock" x="522" y="108" width="86" height="112" rx="20"/>
+  <rect x="515" y="138" width="12" height="9" rx="3" fill="#4FD1B5"/>
+  <rect x="515" y="182" width="12" height="9" rx="3" fill="#4FD1B5"/>
+  <circle cx="574" cy="164" r="6" fill="#4FD1B5"/>
+  <g class="spark" stroke="#4FD1B5" stroke-width="4" stroke-linecap="round">
+    <path d="M512 120 L498 104"/><path d="M512 205 L498 220"/><path d="M510 164 L492 164"/>
+  </g>
+  <line x1="316" y1="214" x2="306" y2="250" stroke="#4A4D86" stroke-width="11" stroke-linecap="round"/>
+  <line x1="336" y1="214" x2="350" y2="250" stroke="#4A4D86" stroke-width="11" stroke-linecap="round"/>
+  <ellipse cx="302" cy="251" rx="14" ry="6" fill="#F4F1EA"/>
+  <ellipse cx="354" cy="251" rx="14" ry="6" fill="#F4F1EA"/>
+  <g class="lean">
+    <path class="cable" d="M56 214 C100 270 150 180 200 238 S262 262 300 200 S380 150 406 140"/>
+    <path class="flow" d="M56 214 C100 270 150 180 200 238 S262 262 300 200 S380 150 406 140"/>
+    <rect x="300" y="140" width="50" height="80" rx="14" fill="#F4F1EA"/>
+    <path d="M327 154 L315 182 H326 L321 204 L339 174 H328 Z" fill="#4FD1B5"/>
+    <line x1="346" y1="154" x2="408" y2="140" stroke="#F2C6A0" stroke-width="13" stroke-linecap="round"/>
+    <rect x="404" y="126" width="44" height="28" rx="8" fill="#F4F1EA"/>
+    <rect x="448" y="130" width="24" height="7" rx="3" fill="#F4F1EA"/>
+    <rect x="448" y="144" width="24" height="7" rx="3" fill="#F4F1EA"/>
+    <circle cx="410" cy="140" r="9" fill="#F2C6A0"/>
+    <circle cx="326" cy="104" r="34" fill="#F2C6A0"/>
+    <path d="M290 98 A36 36 0 0 1 362 98 Z" fill="#4FD1B5"/>
+    <rect x="284" y="96" width="84" height="9" rx="4" fill="#2FA88F"/>
+    <circle cx="314" cy="109" r="8" fill="#fff"/><circle cx="340" cy="109" r="8" fill="#fff"/>
+    <circle cx="318" cy="108" r="3.6" fill="#1B1C36"/><circle cx="344" cy="108" r="3.6" fill="#1B1C36"/>
+    <path d="M304 96 L322 101 M348 96 L332 101" stroke="#1B1C36" stroke-width="3" stroke-linecap="round"/>
+    <ellipse class="mouth" cx="326" cy="127" rx="9" ry="6" fill="#1B1C36"/>
+    <circle class="sweat" cx="364" cy="92" r="4" fill="#8BE3FF"/>
+    <circle class="sweat s2" cx="290" cy="110" r="3.5" fill="#8BE3FF"/>
+    <g id="zap" stroke="#FFD84D" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M270 70 L286 84 L276 90 L292 104"/><path d="M382 70 L366 84 L376 90 L360 104"/><path d="M326 52 L318 66 L330 66 L322 80"/>
     </g>
   </g>
-  <g class="plug">
-    <path class="cable" d="M-400 205 C-200 205 -120 140 -20 125 L150 125"/>
-    <path class="flow" d="M-400 205 C-200 205 -120 140 -20 125 L150 125"/>
-    <rect x="150" y="104" width="74" height="42" rx="12" fill="#F4F1EA"/>
-    <rect x="224" y="98" width="30" height="9" rx="3" fill="#F4F1EA"/>
-    <rect x="224" y="142" width="30" height="9" rx="3" fill="#F4F1EA"/>
-    <rect x="164" y="116" width="40" height="6" rx="3" fill="#B9BADB"/>
-    <g class="spark" stroke="#4FD1B5" stroke-width="4" stroke-linecap="round">
-      <path d="M262 84 L246 70"/><path d="M262 166 L246 182"/><path d="M270 125 L248 125"/>
-    </g>
-  </g>
+  <rect x="22" y="168" width="72" height="84" rx="12" fill="#23254A" stroke="#4FD1B5" stroke-width="3"/>
+  <path d="M60 184 L46 214 H58 L52 238 L74 204 H62 Z" fill="#4FD1B5"/>
 </svg>
+<div id="bub">Kabel ni pendek 2 cm. Kami tetap tak putus asa.</div>
+</div>
+<div class="tap" id="tapn">Ketuk abang tu. Dia sensitif.</div>
 
 <div class="hand">Dah tak sabar ke?</div>
-<h1>Sabar sikit. Kami tengah sambungkan.</h1>
-<p class="sub">Tinggalkan nombor telefon atau emel anda. Kami akan hantar notifikasi bila ia dilancarkan.</p>
+<h1>404. Tapi ini sengaja.</h1>
+<p class="sub">Sesuatu tengah disambungkan. Tinggalkan nombor telefon atau emel anda, kami hantar notifikasi bila ia dilancarkan.</p>
 
 <form class="card" id="wl" novalidate>
+  <h2>Nak jadi orang pertama tahu?</h2>
   <div class="seg" role="tablist">
     <button type="button" data-m="tel" class="on">Nombor telefon</button>
     <button type="button" data-m="email">Emel</button>
@@ -89,27 +133,46 @@ input#kontak:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(79,209,181
   <button id="btn" type="submit">Maklumkan saya</button>
   <div id="msg" role="status" aria-live="polite"></div>
   <div class="note">Hanya digunakan untuk memaklumkan pelancaran. Tiada spam.</div>
+  <a class="tt" href="https://www.tiktok.com/@faims.hq" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4FD1B5" d="M16.6 3c.3 2.3 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.2c0 3.4-2.6 5.9-5.8 5.9-3.1 0-5.7-2.5-5.7-5.7 0-3.3 2.8-6 6.2-5.7v3.2c-1.6-.4-3 .8-3 2.3 0 1.3 1 2.4 2.5 2.4 1.4 0 2.4-1 2.4-2.6V3z"/></svg>
+    Follow TikTok @faims.hq
+  </a>
 </form>
 
-<div class="follow">Follow dulu: <span class="p">@faims.io</span><span class="p">@faims.hq</span></div>
+<div class="gh">
+  <h2>Sementara tunggu, main sikit</h2>
+  <p>Tangkap kilat. Elak air (air dan elektrik tak berkawan).</p>
+  <div class="pw">
+    <div class="l"><span>Kuasa pelancaran</span><span id="pwp">0%</span></div>
+    <div class="t"><div id="pwf"></div></div>
+    <div id="pwm"></div>
+  </div>
+  <canvas id="cv" width="360" height="480" tabindex="0" aria-label="Game tangkap kilat"></canvas>
+</div>
+
+<div class="foot">faims.io</div>
+</div>
 
 <script>
 (function(){
 var ENDPOINT='https://script.google.com/macros/s/AKfycbyjZXjexPIZ1yKWuZUxz9GuyoFPREx1CscbJUDGB6hkC8agORguGerjoyX9TYmyQ24q4Q/exec';
+
+/* ---- borang ---- */
 var f=document.getElementById('wl'),k=document.getElementById('kontak'),b=document.getElementById('btn'),m=document.getElementById('msg');
 var mode='tel';
-f.querySelectorAll('.seg button').forEach(function(x){
+var segs=f.querySelectorAll('.seg button');
+for(var i=0;i<segs.length;i++){(function(x){
   x.addEventListener('click',function(){
     mode=x.getAttribute('data-m');
-    f.querySelectorAll('.seg button').forEach(function(y){y.classList.toggle('on',y===x)});
-    if(mode==='tel'){k.type='tel';k.inputMode='tel';k.autocomplete='tel';k.placeholder='cth: 0123456789';k.setAttribute('aria-label','Nombor telefon')}
-    else{k.type='email';k.inputMode='email';k.autocomplete='email';k.placeholder='cth: nama@emel.com';k.setAttribute('aria-label','Emel')}
-    k.value='';m.textContent='';k.focus();
+    for(var j=0;j<segs.length;j++){segs[j].className=(segs[j]===x)?'on':''}
+    if(mode==='tel'){k.type='tel';k.setAttribute('inputmode','tel');k.setAttribute('autocomplete','tel');k.placeholder='cth: 0123456789';k.setAttribute('aria-label','Nombor telefon')}
+    else{k.type='email';k.setAttribute('inputmode','email');k.setAttribute('autocomplete','email');k.placeholder='cth: nama@emel.com';k.setAttribute('aria-label','Emel')}
+    k.value='';m.textContent='';
   });
-});
+})(segs[i])}
 f.addEventListener('submit',function(e){
   e.preventDefault();
-  var v=(k.value||'').trim(),ok;
+  var v=(k.value||'').replace(/^\s+|\s+$/g,''),ok;
   if(mode==='tel'){v=v.replace(/[\s-]/g,'');ok=/^\+?\d{9,13}$/.test(v)}
   else{v=v.toLowerCase();ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)}
   if(!ok){m.style.color='#FF8A80';m.textContent=mode==='tel'?'Nombor telefon tak sah. Cuba semula.':'Emel tak sah. Cuba semula.';return}
@@ -121,6 +184,125 @@ f.addEventListener('submit',function(e){
     m.style.color='#FF8A80';m.textContent='Tak berjaya. Cuba lagi sekejap.';b.disabled=false;
   });
 });
+
+/* ---- abang tukang elektrik ---- */
+var stage=document.getElementById('stage'),bub=document.getElementById('bub'),tapn=document.getElementById('tapn');
+var lines=['Kabel ni pendek 2 cm. Kami tetap tak putus asa.','Jangan tengok. Abang tengah fokus.','404? Bukan rosak. Memang sengaja.','Sikit lagi... sikit lagi...','Sapa suruh beli kabel murah.','Tahan nafas. Dah nak kena.','Rahsia besar. Tak boleh bagitau.'];
+var li=0,hits=0,lock=false;
+function say(t){bub.textContent=t;bub.style.animation='none';void bub.offsetWidth;bub.style.animation=''}
+setInterval(function(){if(!lock){li=(li+1)%lines.length;say(lines[li])}},3600);
+function shock(){
+  hits++;lock=true;
+  var t=hits===1?'Aduh!':hits<5?'Eh! Jangan!':hits<10?'Abang kena kejut '+hits+' kali dah!':hits<20?'Okey okey, abang dah kenal awak.':'Pergi isi nombor tu. Tolong.';
+  say(t);tapn.textContent='Abang dah kena kejut '+hits+' kali';
+  stage.className='shock';
+  setTimeout(function(){stage.className='';lock=false},900);
+}
+stage.addEventListener('click',shock);
+stage.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();shock()}});
+
+/* ---- game ---- */
+var cv=document.getElementById('cv'),c=cv.getContext('2d');
+var dpr=Math.min(window.devicePixelRatio||1,2),W=360,H=480;
+cv.width=W*dpr;cv.height=H*dpr;c.scale(dpr,dpr);
+var pwf=document.getElementById('pwf'),pwp=document.getElementById('pwp'),pwm=document.getElementById('pwm');
+var state='idle',score=0,lives=3,items=[],spawn=0,px=W/2,tx=W/2,flash=0,over='',charge=0,lockUntil=0,last=0,raf=0,best=0,keys={};
+try{best=parseInt(localStorage.getItem('faimsBest')||'0',10)||0}catch(e){}
+var FONT='system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+
+function setPower(){
+  var p=Math.min(100,Math.round(charge));
+  pwf.style.width=p+'%';pwp.textContent=p+'%';
+  pwm.textContent=p>=100?'Penuh 100%! Tapi kami belum tekan butang lagi. Tinggalkan nombor dulu.':p>=60?'Dah lebih separuh. Abang mula senyum.':p>=20?'Mula ada kuasa. Teruskan.':'';
+}
+function start(){
+  state='play';score=0;lives=3;items=[];spawn=0.3;flash=0;px=tx=W/2;last=0;
+  cancelAnimationFrame(raf);raf=requestAnimationFrame(loop);
+}
+function end(){
+  state='over';
+  if(score>best){best=score;try{localStorage.setItem('faimsBest',String(best))}catch(e){}}
+  over=score<5?'Skor '+score+'. Abang Sambung pun malu.':score<15?'Skor '+score+'. Boleh la. Ada bakat.':score<30?'Skor '+score+'. Laju tangan. Jangan lupa isi nombor tu.':'Skor '+score+'. Gila. Awak patut kerja dengan kami.';
+  lockUntil=Date.now()+700;draw();
+}
+function bolt(x,y,s){c.beginPath();c.moveTo(x+2*s,y-14*s);c.lineTo(x-9*s,y+3*s);c.lineTo(x-1*s,y+3*s);c.lineTo(x-4*s,y+15*s);c.lineTo(x+9*s,y-4*s);c.lineTo(x+1*s,y-4*s);c.closePath()}
+function drop(x,y){c.beginPath();c.moveTo(x,y-15);c.bezierCurveTo(x+15,y+2,x+11,y+15,x,y+15);c.bezierCurveTo(x-11,y+15,x-15,y+2,x,y-15);c.closePath()}
+function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.lineTo(x+w-r,y);c.quadraticCurveTo(x+w,y,x+w,y+r);c.lineTo(x+w,y+h-r);c.quadraticCurveTo(x+w,y+h,x+w-r,y+h);c.lineTo(x+r,y+h);c.quadraticCurveTo(x,y+h,x,y+h-r);c.lineTo(x,y+r);c.quadraticCurveTo(x,y,x+r,y);c.closePath()}
+function wrap(t,x,y,max,lh){var w=t.split(' '),l='',n=0;for(var i=0;i<w.length;i++){var tt=l?l+' '+w[i]:w[i];if(c.measureText(tt).width>max&&l){c.fillText(l,x,y+n*lh);l=w[i];n++}else l=tt}c.fillText(l,x,y+n*lh)}
+function player(){
+  var fy=H-26,hurt=flash>0;
+  c.lineCap='round';
+  c.strokeStyle='#4A4D86';c.lineWidth=7;c.beginPath();c.moveTo(px-6,fy-20);c.lineTo(px-8,fy);c.moveTo(px+6,fy-20);c.lineTo(px+8,fy);c.stroke();
+  c.strokeStyle='#F2C6A0';c.lineWidth=6;c.beginPath();c.moveTo(px-14,fy-48);c.lineTo(px-30,fy-84);c.moveTo(px+14,fy-48);c.lineTo(px+30,fy-84);c.stroke();
+  c.fillStyle='#F4F1EA';rr(px-15,fy-54,30,36,8);c.fill();
+  c.fillStyle='#4FD1B5';bolt(px,fy-36,.7);c.fill();
+  c.fillStyle='#F2C6A0';c.beginPath();c.arc(px,fy-70,14,0,7);c.fill();
+  c.fillStyle='#4FD1B5';c.beginPath();c.arc(px,fy-73,15,Math.PI,0);c.fill();c.fillStyle='#2FA88F';c.fillRect(px-19,fy-74,38,5);
+  c.fillStyle='#1B1C36';
+  if(hurt){c.font='bold 9px '+FONT;c.textAlign='center';c.fillText('x   x',px,fy-65);c.beginPath();c.arc(px,fy-60,3,0,7);c.fill()}
+  else{c.beginPath();c.arc(px-5,fy-68,2,0,7);c.arc(px+5,fy-68,2,0,7);c.fill();c.strokeStyle='#1B1C36';c.lineWidth=2;c.beginPath();c.arc(px,fy-64,5,.15*Math.PI,.85*Math.PI);c.stroke()}
+  c.fillStyle='#4FD1B5';rr(px-42,fy-92,84,10,5);c.fill();
+}
+function draw(){
+  c.clearRect(0,0,W,H);
+  var g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1F2042');g.addColorStop(1,'#14152B');c.fillStyle=g;c.fillRect(0,0,W,H);
+  c.fillStyle='#2A2C52';c.fillRect(0,H-24,W,24);
+  for(var i=0;i<items.length;i++){var it=items[i];
+    if(it.t==='b'){c.shadowColor='#4FD1B5';c.shadowBlur=12;c.fillStyle='#4FD1B5';bolt(it.x,it.y,1.2);c.fill();c.shadowBlur=0}
+    else{c.fillStyle='#6EC1FF';drop(it.x,it.y);c.fill();c.fillStyle='rgba(255,255,255,.55)';c.beginPath();c.arc(it.x-4,it.y+2,3,0,7);c.fill()}
+  }
+  player();
+  c.textAlign='left';c.fillStyle='#F4F1EA';c.font='bold 16px '+FONT;c.fillText('Skor '+score,14,26);
+  c.textAlign='right';c.fillStyle='#9A9CC4';c.font='12px '+FONT;c.fillText('Terbaik '+best,W-14,24);
+  c.textAlign='left';c.font='bold 18px '+FONT;for(var h=0;h<3;h++){c.fillStyle=h<lives?'#FF6B7A':'#3A3C66';c.fillText('♥',14+h*20,50)}
+  if(flash>0){c.fillStyle='rgba(255,80,90,'+Math.min(.35,flash)+')';c.fillRect(0,0,W,H)}
+  if(state!=='play'){
+    c.fillStyle='rgba(20,21,43,.82)';c.fillRect(0,0,W,H);
+    c.textAlign='center';c.fillStyle='#4FD1B5';c.font='900 26px '+FONT;
+    if(state==='idle'){
+      c.fillText('Tangkap Kilat',W/2,150);
+      c.fillStyle='#C9CBE8';c.font='15px '+FONT;wrap('Seret jari (atau tetikus) untuk gerakkan abang. Tangkap kilat, elak titisan air.',W/2,190,260,22);
+      c.fillStyle='#4FD1B5';rr(W/2-80,262,160,46,23);c.fill();c.fillStyle='#12132A';c.font='800 17px '+FONT;c.fillText('Mula main',W/2,291);
+    }else{
+      c.fillText('Habis!',W/2,140);
+      c.fillStyle='#F4F1EA';c.font='bold 17px '+FONT;wrap(over,W/2,182,270,24);
+      c.fillStyle='#4FD1B5';rr(W/2-80,274,160,46,23);c.fill();c.fillStyle='#12132A';c.font='800 17px '+FONT;c.fillText('Main lagi',W/2,303);
+    }
+  }
+}
+function loop(ts){
+  if(state!=='play')return;
+  if(!last)last=ts;var dt=Math.min(.05,(ts-last)/1000);last=ts;
+  if(keys.l)tx-=300*dt;if(keys.r)tx+=300*dt;
+  tx=Math.max(40,Math.min(W-40,tx));px+=(tx-px)*Math.min(1,dt*18);
+  if(flash>0)flash-=dt;
+  spawn-=dt;
+  if(spawn<=0){
+    spawn=Math.max(.33,.9-score*.012);
+    items.push({x:20+Math.random()*(W-40),y:-16,t:Math.random()<(.28+Math.min(.2,score*.005))?'w':'b',v:(130+Math.min(190,score*3.5))*(.85+Math.random()*.3)});
+  }
+  var tray=H-26-92;
+  for(var i=items.length-1;i>=0;i--){
+    var it=items[i];it.y+=it.v*dt;
+    if(it.y+14>=tray&&it.y-14<=tray+14&&Math.abs(it.x-px)<44){
+      if(it.t==='b'){score++;charge=Math.min(100,charge+3);setPower()}
+      else{lives--;flash=.5;if(lives<=0){items.splice(i,1);end();return}}
+      items.splice(i,1);continue;
+    }
+    if(it.y>H+20)items.splice(i,1);
+  }
+  draw();raf=requestAnimationFrame(loop);
+}
+function setX(e){var r=cv.getBoundingClientRect();tx=(e.clientX-r.left)/r.width*W;if(state!=='play')px=tx}
+cv.addEventListener('pointermove',setX);
+cv.addEventListener('pointerdown',function(e){setX(e);if(state!=='play'&&Date.now()>lockUntil)start()});
+cv.addEventListener('keydown',function(e){
+  if(e.key==='ArrowLeft'){keys.l=true;e.preventDefault()}
+  else if(e.key==='ArrowRight'){keys.r=true;e.preventDefault()}
+  else if((e.key==='Enter'||e.key===' ')&&state!=='play'&&Date.now()>lockUntil){e.preventDefault();start()}
+});
+cv.addEventListener('keyup',function(e){if(e.key==='ArrowLeft')keys.l=false;if(e.key==='ArrowRight')keys.r=false});
+draw();
 })();
 </script>
 </body>
